@@ -191,7 +191,7 @@ function shBuildSetSheet(rec) {
     items = C.answers.map((n, i) => ({ stem: "", choices: Array.from({ length: Math.max(2, Math.min(5, n | 0)) }, () => ""), key: kidx(i) }));
     template = "answers";
   } else {
-    items = (C.items || []).map((it, i) => ({ stem: String(it.stem || ""), choices: (it.choices || []).map(String), key: kidx(i), hint: it.hint || "" }));
+    items = (C.items || []).map((it, i) => ({ stem: String(it.stem || ""), choices: (it.choices || []).map(String), key: kidx(i), hint: it.hint || "", fig: it.fig || null }));
     if (C.passage && C.passage.text) passage = { title: String(C.passage.title || ""), text: String(C.passage.text), poem: false, id: "set" };
     const young = (rec.band | 0) <= 1;
     template = passage ? (young ? "passage4" : "passage5") : (young && items.length <= 6 ? "grid6" : "grid8");

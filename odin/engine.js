@@ -210,6 +210,11 @@ function standards(data, subject, code, taught) {
     for (const f of files.filter(f => f.source === "Performance Matters")) {
       f.items.forEach((it, k) => { if (it.code === st.code && f.rows[code]) items.push({ ...it, file: f.name, correct: f.rows[code][k] }); });
     }
+    // 0.11: a Di-Jestor post-check's questions tagged with this standard, once the student's sheet is scored
+    for (const set of (data.sets || []).filter(x => x.role === "post" && x.subject === subject && x.key && !x.key.includes("?"))) {
+      const sh = (set.sheets || []).find(x => x.code === code && x.status === "done" && x.answers);
+      if (sh) ((set.content || {}).items || []).forEach((it, k) => { if (it.code === st.code) items.push({ code: it.code, file: "Di-Jestor · " + set.title, correct: sh.answers[k] === set.key[k] ? 1 : 0 }); });
+    }
     let status, basis;
     const ir = st.code === phonicsCode ? files.find(f => f.source === "i-Ready") : null;
     if (!t.taught) {
@@ -492,7 +497,7 @@ const LIBRARY = {
 
 // ===== Odin 0.3: progress monitoring, weekly focus, interests and content matching =====
 // Plain code, no AI. Every number on screen can be traced to a row in the data.
-const ODIN_VERSION = "0.10.0-alpha";
+const ODIN_VERSION = "0.11.0-alpha";
 const CHECK_PASS = 0.8;   // a post-check at or above 80% means the weekly skill is met
 const CHECK_LOW = 0.6;    // two post-checks in a row under 60% on the same skill: not responding yet
 const YEAR_GROWTH = 1.0;  // a typical year of growth on the grade-level scale

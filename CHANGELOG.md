@@ -1,5 +1,10 @@
 # DI-ana changes
 
+## 0.2.1-alpha · December 2026
+
+- Shares Odin 0.11.0's engine (`tools/sync_odin.py`): sets made by Di-Jestor, Odin's new two-week plans, print and scan
+  the same way (a question may carry one of Odin's figures now). Checked with an Odin 0.11.0 server.
+
 ## 0.2.0-alpha · November 2026
 
 Needs Odin 0.10.0 or newer for making tests and worksheets at school (scanning Odin's own sheets still works with 0.9.5).

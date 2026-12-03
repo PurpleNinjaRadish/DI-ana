@@ -6,6 +6,8 @@ practice 1 and 2, and the post-check. Hold the phone over a sheet until it beeps
 the answers to the school's Odin server; Odin scores them with its own answer keys and shows the pre- and post-check
 scores on its Weekly focus and Progress tabs.
 
+Sheets of the two-week plans made in [Di-Jestor](https://purpleninjaradish.github.io/Odin-2/di-jestor/) scan the same way.
+
 It also **makes tests and worksheets** (0.2): an answer sheet for any multiple-choice worksheet (from its PDF, where
 DI-ana counts the questions and choices), or a test or practice sheet written with AI and checked by the teacher. Each
 prints with an answer key sheet: bubble in the key, scan it with the students' sheets, and every sheet is scored.
@@ -15,7 +17,7 @@ prints with an answer key sheet: bubble in the key, scan it with the students' s
 **The Android app:** [diana-android.apk](https://github.com/PurpleNinjaRadish/DI-ana/raw/android-build/diana-android.apk)
 (the latest build; its emulator check is on the [android-build](https://github.com/PurpleNinjaRadish/DI-ana/tree/android-build) branch).
 
-Version 0.2.0-alpha. It reads sheets with Odin 0.10.0's scanner (see `odin/SOURCE.json`).
+Version 0.2.1-alpha. It reads sheets with Odin 0.11.0's scanner (see `odin/SOURCE.json`).
 
 ## Walkthrough
 

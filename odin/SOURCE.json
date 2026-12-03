@@ -1,7 +1,7 @@
 {
- "odinVersion": "0.10.0-alpha",
- "odinCommit": "198d36ef13cdb36339abbaec1eb96a706c4c742c",
- "copied": "2026-11-23",
+ "odinVersion": "0.11.0-alpha",
+ "odinCommit": "88fc27ace14b3788058a51595ce117a92dc1786f (with changes not yet committed)",
+ "copied": "2026-12-03",
  "files": {
   "ai.js": {
    "from": "ai.js",
@@ -13,7 +13,7 @@
   },
   "engine.js": {
    "from": "engine.js",
-   "sha256": "d08a2fc9f33a3c30ea21b47ae8844c097c890dbe88af7ec65e4489f9bcb2b4cb"
+   "sha256": "d9c71e5de477d884bef981f6278e7111f2d32fa84f1f38954385b699b561fae2"
   },
   "fonts/LICENSE-atkinson-hyperlegible-mono.txt": {
    "from": "public/fonts/LICENSE-atkinson-hyperlegible-mono.txt",
@@ -65,7 +65,7 @@
   },
   "sheets.js": {
    "from": "sheets.js",
-   "sha256": "7e1a76a9c178af592e67329eda4da3357c45726dfd4ddbb15459bdf6ee071092"
+   "sha256": "096c5da2f4f8537bfb29b3d83046f73a32b74e76852d38e9affe57ee770e3f22"
   },
   "sheets_math.js": {
    "from": "sheets_math.js",
